@@ -1,0 +1,3 @@
+# GitHub Pages: o CLAUDE.md e qualquer .md nunca vao ao ar.
+exclude:
+  - "*.md"
